@@ -1,0 +1,19 @@
+STEP BY STEP
+
+After opening terminal, 
+-git init
+-git add .
+-git commit –m “your message”
+-git remote add origin <repository-URL>
+-git push
+
+When you want to pull from your latest update, 
+-git pull
+
+
+After first push, you only need this things
+
+-git add .
+-git commit -m "update message"
+-git push
+-git pull
